@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="睛灵，一个与你的眼睛共感的桌面伙伴，用眨眼、远眺和起身提醒，陪你守护火眼金睛"><link rel="icon" href="brand-icon.png" type="image/png"><title>睛灵 · 陪你守护火眼金睛</title>
+<style>
+@font-face{font-family:source;src:url(light.otf);font-weight:300;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#0c1015;color:#f3eee4;font-family:source,'Microsoft YaHei',sans-serif;font-weight:300;min-height:100svh;display:flex;flex-direction:column;background-image:radial-gradient(ellipse at 75% 60%,#1b1929 0,transparent 65%)}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}header,main,footer{width:88%;max-width:1440px;margin-inline:auto}header{height:92px;display:flex;align-items:center;border-bottom:1px solid #ffffff15;flex-shrink:0}.logo{font-family:'Microsoft YaHei',sans-serif;font-size:26px;font-weight:600;display:inline-flex;align-items:center;min-height:44px}main{flex:1}.hero{display:grid;grid-template-columns:minmax(0,36fr) minmax(0,59fr);gap:5%;align-items:start;padding:70px 0 80px}.copy{min-width:0}.eyebrow{display:block;color:#d6b57e;font-size:16px;line-height:1.5;margin:0 0 26px}h1{font-size:clamp(36px,4.2vw,66px);font-weight:300;line-height:1.28;letter-spacing:.02em;margin:0 0 28px}h1 span{display:block;white-space:nowrap}.intro{font-size:18px;line-height:1.9;color:#b6bac4;margin:0}.actions{margin-top:32px}.primary{padding:15px 25px;min-height:52px;border:0;border-radius:8px;background:#e5c38a;color:#211c15;font-size:16px;transition:background .18s}.primary:hover{background:#efd3a1}.demo{min-width:0;margin:0}.demo video{width:100%;aspect-ratio:16/9;display:block;object-fit:contain;background:#090d12;border:1px solid #ffffff15;border-radius:12px}footer{padding:24px 0;border-top:1px solid #ffffff12;font-size:14px;color:#9ba2ad}dialog{width:min(460px,90vw);padding:28px;background:#121620;color:#f3eee4;border:1px solid #ffffff35;border-radius:12px}dialog::backdrop{background:#000b}dialog h2{font-size:22px;font-weight:300;margin-top:0}dialog p{font-size:16px;line-height:1.8;color:#b6bac4}dialog button{min-height:44px;padding:10px 22px;color:inherit;border:1px solid #ffffff35;border-radius:6px;background:transparent}:focus-visible{outline:2px solid #e5c38a;outline-offset:5px}
+@media(min-width:1600px){.hero{padding-top:90px}}
+@media(max-width:1000px){.hero{grid-template-columns:minmax(0,40fr) minmax(0,55fr)}h1{font-size:clamp(28px,3.8vw,40px)}.intro{font-size:16px}}
+@media(max-width:750px){header{height:76px}.hero{display:flex;flex-direction:column;gap:36px;padding:38px 0 48px}.copy,.demo{width:100%}h1{font-size:clamp(28px,7vw,48px);margin-bottom:22px}.eyebrow{margin-bottom:20px}.intro{font-size:16px}.actions{margin-top:26px}footer{font-size:14px}}
+
+/* 左侧以标题、说明、行动组成三个清晰层级，与影片共享上下基线。 */
+.hero{grid-template-columns:minmax(0,36fr) minmax(0,59fr);align-items:stretch}
+.copy{display:flex;flex-direction:column;align-items:flex-start;padding:0 0 2px}
+h1{font-size:clamp(30px,3.35vw,54px);line-height:1.42;letter-spacing:.015em;margin:-.12em 0 26px}
+.intro{font-size:17px;line-height:1.95;color:#afb4be;letter-spacing:.025em}
+.actions{margin-top:auto;padding-top:34px}
+.primary{min-width:184px;min-height:52px;padding:15px 28px;border-radius:7px;font-family:'Microsoft YaHei',sans-serif;font-size:15px;font-weight:400}
+@media(max-width:1000px) and (min-width:751px){h1{font-size:3.35vw;margin-bottom:18px}.intro{font-size:15px}.actions{padding-top:24px}.primary{min-width:166px;min-height:48px;padding:12px 22px}}
+@media(max-width:750px){.copy{padding:0}h1{font-size:clamp(30px,7.4vw,48px);line-height:1.4;margin:0 0 22px}.intro{font-size:16px}.actions{margin-top:0;padding-top:28px}}
+
+.eyebrow{font-size:15px;letter-spacing:.06em;margin:0 0 18px;line-height:1.5;color:#d6b57e}
+h1{margin:0 0 22px;font-size:clamp(30px,3.15vw,50px);line-height:1.4}
+.actions{width:100%;padding-top:28px}
+.primary{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:16px 22px}
+.windows-icon{width:18px;height:18px;flex-shrink:0}.download-icon{width:19px;height:19px;margin-left:18px}
+.download-detail{margin:12px 0 0;font-family:'Microsoft YaHei',sans-serif;font-size:12px;line-height:1.7;color:#969da9;font-weight:400}
+@media(max-width:1000px) and (min-width:751px){h1{font-size:3vw}.eyebrow{margin-bottom:14px}.primary{padding:13px 16px;min-height:48px}.download-icon{margin-left:8px}.download-detail{max-width:230px}}
+@media(max-width:750px){h1{font-size:clamp(30px,7.4vw,48px)}.eyebrow{margin-bottom:18px}.download-detail{font-size:13px}}
+
+.hero{padding-bottom:64px}
+.reminders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;border-top:1px solid #ffffff15;padding:36px 0 44px}
+.reminders article{min-width:0}.reminders h2{font-size:21px;line-height:1.5;font-weight:300;color:#e5c38a;letter-spacing:.04em;margin:0 0 12px}
+.reminders p{font-size:16px;line-height:1.9;color:#afb4be;margin:0}
+@media(max-width:750px){.hero{padding-bottom:38px}.reminders{grid-template-columns:1fr;gap:26px;padding:30px 0 36px}.reminders h2{font-size:20px;margin-bottom:8px}.reminders p{font-size:16px}}
+
+.logo{gap:10px}.logo img{width:48px;height:48px;object-fit:contain;display:block}
+@media(max-width:750px){.logo img{width:42px;height:42px}}
+
+.reminders p{font-size:14px}
+@media(max-width:750px){.reminders p{font-size:15px}}
+
+header{justify-content:flex-end}
+
+@media(min-width:751px){.reminders{display:flex;justify-content:space-between;gap:32px}.reminders article{flex:0 1 auto}.reminders p{white-space:nowrap}}
+@media(min-width:751px) and (max-width:950px){.reminders{gap:24px}.reminders article{flex:1;min-width:0}.reminders p{white-space:normal}}
+</style></head>
+<body><header><a class="logo" href="#" aria-label="睛灵首页"><img src="brand-icon.png" alt="" width="48" height="48"><span>睛灵</span></a></header>
+<main><section class="hero" aria-labelledby="headline"><div class="copy"><p class="eyebrow">陪你守护火眼金睛</p><h1 id="headline"><span>专注你的世界</span><span>也照顾你的眼睛</span></h1><p class="intro">一只与你的眼睛共感的小睛灵<br>火眼金睛的守护灵</p><div class="actions"><a class="primary" id="downloadButton" href="https://github.com/cloudxcold/jingling/releases/download/v0.1.3/EyeGuardian-Setup-0.1.3-win-x64.exe"><svg class="windows-icon" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M1 3l8-1v7H1zm10-1.3L19 .5V9h-8zM1 11h8v7l-8-1zm10 0h8v8.5l-8-1.2z"/></svg><span>下载 Windows 版</span><svg class="download-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg></a><p class="download-detail">Windows 桌面应用<span aria-hidden="true"> · </span>下载安装后开启陪伴</p></div></div><figure class="demo"><video id="heroVideo" aria-label="睛灵产品演示" controls muted playsinline preload="metadata" poster="poster.jpg" src="demo.mp4"></video></figure></section><section class="reminders" aria-label="三种日常提醒"><article><h2>眨眼提醒</h2><p>小睛灵蹦蹦跳跳，唤回你的注意<br>提醒专注的你，眨眨酸涩的眼睛</p></article><article><h2>远眺提醒</h2><p>化身悟空，亮起火眼金睛<br>陪你把目光放远一些</p></article><article><h2>起身提醒</h2><p>挥起金箍棒，敲开片刻忙碌<br>提醒你站起来，放松一下</p></article></section></main>
+<footer>睛灵 · 陪你守护火眼金睛</footer>
+
+<script>
+const hero=document.getElementById('heroVideo');
+if(innerWidth>750&&!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.play().catch(()=>{});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)hero.pause()});
+</script></body></html>
